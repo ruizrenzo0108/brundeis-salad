@@ -1,16 +1,45 @@
-# React + Vite
+# Brundeis Salad · sitio web
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Página oficial de Brundeis Salad (Antofagasta). React + Vite + Tailwind, publicada en Vercel.
 
-Currently, two official plugins are available:
+## Páginas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Ruta    | Qué muestra |
+|---------|-------------|
+| `/`     | Inicio: portada, arma tu bowl, promos, cartas y pedidos, el local y ubicación |
+| `/menu` | Menú Salad (solo para ver, sin pedidos) |
 
-## React Compiler
+La carta **Nutrifit & Proteicos** es otro sitio (menudesayunosfit.vercel.app) y se abre desde aquí con un link.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Dónde se edita cada cosa
 
-## Expanding the Oxlint configuration
+Casi todo se cambia en **`src/datos/`**, sin tocar el diseño:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **`src/datos/sitio.js`**: dirección, horario, Instagram, links de Uber Eats y PedidosYa, precios y pasos de los bowls, promos, tarjetas y fotos.
+- **`src/datos/menu-salad.js`**: ingredientes de la barra (carbohidratos, verduras, proteínas, toppings, salsas). Cuando la carta esté completa, cambia `CARTA_DE_EJEMPLO` a `false`.
+
+Los bowls y promos se escriben una sola vez en `sitio.js` y aparecen en el inicio y en el menú.
+
+Las fotos propias van en `public/img/` y se escriben como `'/img/nombre.jpg'`.
+Los colores de la marca (verde del logo) y las tipografías (Playfair Display y DM Sans) están en `tailwind.config.js`.
+
+## Estructura
+
+```
+src/
+├── datos/           ← contenido editable (links, textos, carta)
+├── componentes/     ← piezas de la página (encabezado, portada, tarjetas…)
+├── paginas/         ← Inicio y MenuSalad
+├── utilidades/      ← formato de precios, mapa, modal
+├── App.jsx          ← decide qué página mostrar según la ruta
+├── main.jsx
+└── index.css
+```
+
+## Comandos
+
+```bash
+npm install     # la primera vez
+npm run dev     # verla en tu computador (http://localhost:5173)
+npm run build   # compilar (lo hace Vercel solo al subir a GitHub)
+```
