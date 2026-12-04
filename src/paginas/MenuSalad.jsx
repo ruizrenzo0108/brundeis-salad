@@ -18,15 +18,18 @@ function Titulo({ children, nota }) {
 }
 
 // Fila de carta: nombre ...... precio
-function Fila({ nombre, detalle, precio }) {
+function Fila({ nombre, detalle, precio, foto }) {
   return (
-    <div className="py-4 border-b border-bosque/10 last:border-0">
+    <div className="py-4 border-b border-bosque/10 last:border-0 flex gap-4 items-center">
+      {foto && <img src={foto} alt="" loading="lazy" className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl object-cover object-bottom shrink-0" />}
+      <div className="flex-1">
       <div className="flex items-baseline gap-3">
         <h3 className="font-semibold text-lg">{nombre}</h3>
         <span className="flex-1 border-b border-dotted border-bosque/25 translate-y-[-4px]" />
         <span className="font-titulo font-bold text-xl text-marca whitespace-nowrap">{formatearPrecio(precio)}</span>
       </div>
       {detalle && <p className="text-bosque/70 mt-1 text-[15px]">{detalle}</p>}
+      </div>
     </div>
   );
 }
@@ -104,7 +107,7 @@ export default function MenuSalad() {
           <Titulo>Promos</Titulo>
           <div className="bg-white rounded-3xl border border-bosque/10 px-6">
             {PROMOS.map((p) => (
-              <Fila key={p.nombre} nombre={p.nombre} detalle={p.incluye.join(' + ')} precio={p.precio} />
+              <Fila key={p.nombre} nombre={p.nombre} detalle={p.incluye.join(' + ')} precio={p.precio} foto={p.foto} />
             ))}
           </div>
         </section>

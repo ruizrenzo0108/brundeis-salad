@@ -57,9 +57,10 @@ export const BOWLS = [
 ];
 
 export const PROMOS = [
-  { nombre: 'Promo 1', precio: 10500, incluye: ['1 bowl mediano', '1 ensalada de frutas', '1 bebida o agua'] },
-  { nombre: 'Promo 2', precio: 10500, incluye: ['1 bowl grande', '1 ensalada de frutas'] },
-  { nombre: 'Promo 3', precio: 10500, incluye: ['1 bowl mediano', '1 jugo de frutas de temporada'] },
+  { nombre: 'Promo 1', precio: 10500, foto: '/img/promo-1.jpg', incluye: ['1 bowl mediano', '1 ensalada de frutas', '1 bebida o agua'] },
+  { nombre: 'Promo 2', precio: 10500, foto: '/img/promo-2.jpg', incluye: ['1 bowl grande', '1 ensalada de frutas'] },
+  { nombre: 'Promo 3', precio: 10500, foto: '/img/promo-3.jpg', incluye: ['1 bowl mediano', '1 jugo de fruta de temporada'] },
+  { nombre: 'Promo 4', precio: 12500, foto: '/img/promo-4.jpg', incluye: ['1 bowl grande', '1 jugo de fruta de temporada'] },
 ];
 
 // ---------------------------------------------------------------------
@@ -117,7 +118,6 @@ export const OPCIONES = [
 export const FOTOS = {
   portada: { src: '/img/portada-barra.jpg', alt: 'Barra de ingredientes frescos frente al muro verde de Brundeis Salad' },
   bowl: { src: '/img/bowl-carne.jpg', alt: 'Bowl con carne, verduras, salsa y huevo visto desde arriba' },
-  promos: { src: '/img/bowls-pollo.jpg', alt: 'Dos bowls de pollo con salsa verde y semillas' },
   local: { src: '/img/local-mesas.jpg', alt: 'Interior del local con mesas de madera y muro verde' },
 };
 
@@ -125,7 +125,7 @@ export const FOTOS = {
 export const GALERIA = [
   { src: '/img/ingredientes.jpg', alt: 'Barra con verduras y toppings', texto: 'Ingredientes frescos cada día', tamano: 'grande' },
   { src: '/img/proteinas.jpg', alt: 'Proteínas calientes en la barra', texto: 'Proteínas preparadas en el día' },
-  { src: '/img/jugos.jpg', alt: 'Dos jugos naturales Brundeis', texto: 'Jugos de fruta' },
-  { src: '/img/batidos.jpg', alt: 'Cinco batidos Brundeis con chocolate', texto: 'Batidos' },
+  { src: '/img/jugos.jpg', alt: 'Dos bebidas Hidratantes y Energéticas Brundeis', texto: 'Hidratantes y Energéticas' },
+  { src: '/img/batidos.jpg', alt: 'Cinco smoothies Brundeis con chocolate', texto: 'Smoothies' },
   { src: '/img/local-barra.jpg', alt: 'Mesón de atención del local', texto: 'Nuestro local en Carrera' },
 ];
