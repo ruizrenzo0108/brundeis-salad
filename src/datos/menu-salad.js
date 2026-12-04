@@ -124,14 +124,6 @@ export const GRUPOS = [
   },
 ];
 
-// Color de cada dressing para dibujar el "chorrito" sobre el bowl
-export const COLOR_DRESSING = {
-  cilantro: '#B9D49A',
-  'mostaza-miel': '#E9B530',
-  sriracha: '#E0532B',
-  ranch: '#F4F1E6',
-};
-
 // ---------------------------------------------------------------------
 //  JUGOS DE LA CASA (mismos de la carta de Fudo)
 //  foto: guardada en public/img/jugos/

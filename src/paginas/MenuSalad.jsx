@@ -1,7 +1,6 @@
 import { ArrowDown, ArrowLeft, Dumbbell, ExternalLink } from 'lucide-react';
 import BotonEnlace from '../componentes/BotonEnlace';
 import Logo from '../componentes/Logo';
-import ArmadorBowl from '../componentes/menu/ArmadorBowl';
 import FotoIngrediente from '../componentes/menu/FotoIngrediente';
 import ModalProximamente from '../componentes/ModalProximamente';
 import PiePagina from '../componentes/PiePagina';
@@ -11,7 +10,6 @@ import { formatearPrecio } from '../utilidades/formato';
 import useProximamente from '../utilidades/useProximamente';
 
 const SECCIONES = [
-  { id: 'armar', nombre: 'Arma tu bowl' },
   { id: 'carta', nombre: 'Ingredientes' },
   { id: 'promos', nombre: 'Promos' },
   { id: 'jugos', nombre: 'Jugos de la casa' },
@@ -31,7 +29,7 @@ function Encabezado({ eyebrow, titulo, nota }) {
 function Ingrediente({ ing }) {
   return (
     <li className="flex items-center gap-3.5">
-      <FotoIngrediente ingrediente={ing} className="w-16 h-16 shrink-0 shadow-sm ring-1 ring-bosque/5" />
+      <FotoIngrediente ingrediente={ing} className="w-20 h-20 shrink-0 shadow-sm ring-1 ring-bosque/5" />
       <div className="min-w-0">
         <p className="font-medium leading-snug">{ing.nombre}</p>
         {ing.detalle && <p className="text-sm text-bosque/60 leading-snug mt-0.5">{ing.detalle}</p>}
@@ -102,8 +100,8 @@ export default function MenuSalad() {
               </span>
             ))}
           </div>
-          <a href="#armar" className="mt-10 inline-flex items-center gap-2 font-semibold text-oliva hover:text-white">
-            Empieza a armarlo <ArrowDown className="w-4 h-4" />
+          <a href="#carta" className="mt-10 inline-flex items-center gap-2 font-semibold text-oliva hover:text-white">
+            Ver la carta <ArrowDown className="w-4 h-4" />
           </a>
         </div>
       </section>
@@ -124,16 +122,6 @@ export default function MenuSalad() {
       </nav>
 
       <main>
-        {/* Armador interactivo */}
-        <section id="armar" className="max-w-6xl mx-auto px-5 py-14 md:py-20 scroll-mt-36">
-          <Encabezado
-            eyebrow="Paso a paso"
-            titulo="Juega a armar tu bowl"
-            nota="Toca los ingredientes y mira cómo va quedando. Es solo para explorar la carta: los pedidos se hacen en la barra o por delivery."
-          />
-          <ArmadorBowl />
-        </section>
-
         {/* Carta completa */}
         <section id="carta" className="bg-white scroll-mt-36">
           <div className="max-w-6xl mx-auto px-5 py-16 md:py-24">

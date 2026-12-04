@@ -48,8 +48,6 @@ export const BOWLS = [
     nombre: 'Bowl mediano',
     precio: 7000,
     pasos: ['Base de lechuga (opcional)', '1 carbohidrato', '3 vegetales', '1 proteína', '1 dressing (aderezo)', '1 topping'],
-    // Cuántos ingredientes de cada grupo lleva (lo usa el armador del menú)
-    limites: { carbohidratos: 1, vegetales: 3, proteinas: 1, dressings: 1, toppings: 1 },
   },
   {
     id: 'grande',
@@ -57,7 +55,6 @@ export const BOWLS = [
     precio: 9000,
     destacado: true,
     pasos: ['Base de lechuga (opcional)', '2 carbohidratos', '4 vegetales', '1 proteína', '2 dressings (aderezos)', '2 toppings'],
-    limites: { carbohidratos: 2, vegetales: 4, proteinas: 1, dressings: 2, toppings: 2 },
   },
 ];
 
