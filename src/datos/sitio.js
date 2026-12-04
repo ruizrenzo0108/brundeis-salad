@@ -44,23 +44,38 @@ export const ENLACES = {
 // ---------------------------------------------------------------------
 export const BOWLS = [
   {
+    id: 'mediano',
     nombre: 'Bowl mediano',
     precio: 7000,
-    pasos: ['Base de lechuga', 'Un carbohidrato', 'Tres verduras', 'Una proteína', 'Un topping', 'Una salsa'],
+    pasos: ['Base de lechuga (opcional)', '1 carbohidrato', '3 vegetales', '1 proteína', '1 dressing (aderezo)', '1 topping'],
+    // Cuántos ingredientes de cada grupo lleva (lo usa el armador del menú)
+    limites: { carbohidratos: 1, vegetales: 3, proteinas: 1, dressings: 1, toppings: 1 },
   },
   {
+    id: 'grande',
     nombre: 'Bowl grande',
     precio: 9000,
     destacado: true,
-    pasos: ['Base de lechuga', 'Dos carbohidratos', 'Cuatro verduras', 'Una proteína', 'Dos toppings', 'Dos salsas'],
+    pasos: ['Base de lechuga (opcional)', '2 carbohidratos', '4 vegetales', '1 proteína', '2 dressings (aderezos)', '2 toppings'],
+    limites: { carbohidratos: 2, vegetales: 4, proteinas: 1, dressings: 2, toppings: 2 },
   },
 ];
 
 export const PROMOS = [
-  { nombre: 'Promo 1', precio: 10500, foto: '/img/promo-1.jpg', incluye: ['1 bowl mediano', '1 ensalada de frutas', '1 bebida o agua'] },
-  { nombre: 'Promo 2', precio: 10500, foto: '/img/promo-2.jpg', incluye: ['1 bowl grande', '1 ensalada de frutas'] },
-  { nombre: 'Promo 3', precio: 10500, foto: '/img/promo-3.jpg', incluye: ['1 bowl mediano', '1 jugo de fruta de temporada'] },
-  { nombre: 'Promo 4', precio: 12500, foto: '/img/promo-4.jpg', incluye: ['1 bowl grande', '1 jugo de fruta de temporada'] },
+  {
+    nombre: 'Promo 1',
+    precio: 10500,
+    foto: '/img/promo-1.jpg',
+    incluye: ['Bowl mediano', 'Ensalada de frutas fresca', 'Bebida mini en lata o agua'],
+  },
+  {
+    nombre: 'Promo 2',
+    precio: 10500,
+    foto: '/img/promo-2.jpg',
+    incluye: ['Bowl grande', 'Ensalada de frutas o bebida en lata (350 ml)'],
+  },
+  { nombre: 'Promo 3', precio: 10500, foto: '/img/promo-3.jpg', incluye: ['Bowl mediano', 'Jugo natural de fruta de temporada'] },
+  { nombre: 'Promo 4', precio: 12500, foto: '/img/promo-4.jpg', incluye: ['Bowl grande', 'Jugo natural de fruta de temporada'] },
 ];
 
 // ---------------------------------------------------------------------

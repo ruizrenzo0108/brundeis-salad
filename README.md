@@ -7,7 +7,7 @@ Página oficial de Brundeis Salad (Antofagasta). React + Vite + Tailwind, public
 | Ruta    | Qué muestra |
 |---------|-------------|
 | `/`     | Inicio: portada, arma tu bowl, promos, cartas y pedidos, el local y ubicación |
-| `/menu` | Menú Salad (solo para ver, sin pedidos) |
+| `/menu` | Menú Salad: armador interactivo de bowl, carta completa con fotos, promos y jugos de la casa (solo para ver, sin pedidos) |
 
 La carta **Nutrifit & Proteicos** es otro sitio (menudesayunosfit.vercel.app) y se abre desde aquí con un link.
 
@@ -16,7 +16,8 @@ La carta **Nutrifit & Proteicos** es otro sitio (menudesayunosfit.vercel.app) y 
 Casi todo se cambia en **`src/datos/`**, sin tocar el diseño:
 
 - **`src/datos/sitio.js`**: dirección, horario, Instagram, links de Uber Eats y PedidosYa, precios y pasos de los bowls, promos, tarjetas y fotos.
-- **`src/datos/menu-salad.js`**: ingredientes de la barra (carbohidratos, verduras, proteínas, toppings, salsas). Cuando la carta esté completa, cambia `CARTA_DE_EJEMPLO` a `false`.
+- **`src/datos/menu-salad.js`**: ingredientes de la barra por grupo (vegetales, carbohidratos, proteínas, dressings, toppings), colores de los dressings y jugos de la casa. Cada ingrediente usa la foto `public/img/ingredientes/<id>.webp`.
+- Cuánto lleva cada tamaño de bowl (los `limites` que usa el armador) está en `BOWLS` dentro de `sitio.js`.
 
 Los bowls y promos se escriben una sola vez en `sitio.js` y aparecen en el inicio y en el menú.
 
@@ -29,6 +30,7 @@ Los colores de la marca (verde del logo) y las tipografías (Playfair Display y 
 src/
 ├── datos/           ← contenido editable (links, textos, carta)
 ├── componentes/     ← piezas de la página (encabezado, portada, tarjetas…)
+│   └── menu/        ← armador de bowl y fotos de ingredientes
 ├── paginas/         ← Inicio y MenuSalad
 ├── utilidades/      ← formato de precios, mapa, modal
 ├── App.jsx          ← decide qué página mostrar según la ruta
