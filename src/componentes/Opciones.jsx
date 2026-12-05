@@ -1,5 +1,5 @@
-import { ArrowRight, Dumbbell, ExternalLink, Salad, ShoppingBag } from 'lucide-react';
-import { OPCIONES } from '../datos/sitio';
+import { ArrowRight, Dumbbell, ExternalLink, Info, Salad, ShoppingBag } from 'lucide-react';
+import { AVISO_DELIVERY, OPCIONES } from '../datos/sitio';
 import BotonEnlace from './BotonEnlace';
 
 const ICONOS = { salad: Salad, nutrifit: Dumbbell, bolsa: ShoppingBag };
@@ -53,6 +53,11 @@ export default function Opciones({ alFaltar }) {
             <TarjetaOpcion key={opcion.id} opcion={opcion} alFaltar={alFaltar} />
           ))}
         </div>
+
+        <p className="mt-8 flex gap-2.5 items-start text-sm text-white/60 max-w-3xl">
+          <Info className="w-4 h-4 shrink-0 mt-0.5 text-oliva" />
+          {AVISO_DELIVERY}
+        </p>
       </div>
     </section>
   );

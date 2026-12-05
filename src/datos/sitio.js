@@ -39,6 +39,10 @@ export const ENLACES = {
     'https://www.pedidosya.cl/restaurantes/antofagasta/brundeis-salad-fababfa4-b4e4-4e81-86c1-3be1cfdcb873-menu',
 };
 
+// Aviso que aparece junto a los botones de Uber Eats y PedidosYa
+export const AVISO_DELIVERY =
+  'En Uber Eats y PedidosYa los precios son un poco más altos que en el local, porque incluyen la comisión de cada plataforma. Si nos visitas, pagas el precio de nuestra carta.';
+
 // ---------------------------------------------------------------------
 //  ARMA TU BOWL (lo mismo que muestran las pantallas del local)
 // ---------------------------------------------------------------------

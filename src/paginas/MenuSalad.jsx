@@ -1,11 +1,11 @@
-import { ArrowDown, ArrowLeft, Dumbbell, ExternalLink } from 'lucide-react';
+import { ArrowDown, ArrowLeft, Dumbbell, ExternalLink, Info } from 'lucide-react';
 import BotonEnlace from '../componentes/BotonEnlace';
 import Logo from '../componentes/Logo';
 import FotoIngrediente from '../componentes/menu/FotoIngrediente';
 import ModalProximamente from '../componentes/ModalProximamente';
 import PiePagina from '../componentes/PiePagina';
 import { GRUPOS, JUGOS } from '../datos/menu-salad';
-import { BOWLS, ENLACES, FOTOS, PROMOS } from '../datos/sitio';
+import { AVISO_DELIVERY, BOWLS, ENLACES, FOTOS, PROMOS } from '../datos/sitio';
 import { formatearPrecio } from '../utilidades/formato';
 import useProximamente from '../utilidades/useProximamente';
 
@@ -232,6 +232,10 @@ export default function MenuSalad() {
                 Pedir por PedidosYa <ExternalLink className="w-4 h-4" />
               </BotonEnlace>
             </div>
+            <p className="mt-5 mx-auto max-w-xl flex gap-2 items-start justify-center text-sm text-bosque/60">
+              <Info className="w-4 h-4 shrink-0 mt-0.5 text-marca" />
+              <span>{AVISO_DELIVERY}</span>
+            </p>
             <a
               href={ENLACES.nutrifit}
               target="_blank"
